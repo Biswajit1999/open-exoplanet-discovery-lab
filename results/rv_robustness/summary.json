@@ -1,0 +1,69 @@
+{
+  "data_class": "synthetic numerical demonstration; not an observational detection",
+  "seed": 20261018,
+  "n_observations": 165,
+  "time_unit": "days",
+  "velocity_unit": "m/s",
+  "injected_planet_period_days": 12.7,
+  "injected_planet_semi_amplitude_m_s": 1.7,
+  "injected_activity_slope_m_s_per_proxy_unit": 0.55,
+  "window_alias_peaks": [
+    {
+      "frequency_per_day": 0.9993040578098944,
+      "period_days": 1.000696426862942,
+      "power": 0.7061111499507821
+    },
+    {
+      "frequency_per_day": 0.005329627570872707,
+      "period_days": 187.63037129745516,
+      "power": 0.4608692075715412
+    },
+    {
+      "frequency_per_day": 1.0024102279043914,
+      "period_days": 0.9975955673263329,
+      "power": 0.4391675359193596
+    },
+    {
+      "frequency_per_day": 1.004739855475264,
+      "period_days": 0.9952825047703299,
+      "power": 0.43350014296102723
+    },
+    {
+      "frequency_per_day": 0.9969744302390218,
+      "period_days": 1.0030347516136926,
+      "power": 0.3271082433637475
+    },
+    {
+      "frequency_per_day": 0.9938682601445248,
+      "period_days": 1.006169570054067,
+      "power": 0.2540327341272771
+    }
+  ],
+  "full_best_period_days": 12.703786191536748,
+  "full_best_power": 0.8322489001932323,
+  "leave_season_out_best_period_days": {
+    "season-1": 12.703786191536748,
+    "season-2": 12.703786191536748,
+    "season-3": 12.703786191536748
+  },
+  "relative_period_shifts": {
+    "season-1": 0.0,
+    "season-2": 0.0,
+    "season-3": 0.0
+  },
+  "activity_slope": 0.588981325242769,
+  "activity_slope_formal_error": 0.05152468756396034,
+  "leave_season_out_activity_slopes": {
+    "season-1": 0.5730750220896919,
+    "season-2": 0.6753666408040347,
+    "season-3": 0.5199471306162885
+  },
+  "activity_slope_sign_stable": true,
+  "limitations": [
+    "no FAP calibration",
+    "floating-mean single sinusoid only",
+    "correlated noise not modelled",
+    "season exclusion reduces sample size",
+    "activity slope is descriptive and not causal"
+  ]
+}
