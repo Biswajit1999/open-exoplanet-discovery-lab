@@ -12,6 +12,12 @@
 
 [Research interface](https://biswajit1999.github.io/open-exoplanet-discovery-lab/) · [validated result record](research/RESULTS_2026-09-23.md) · [data-release registry](research/DATA_RELEASE_REGISTRY.md)
 
+## Research evidence and downloads
+
+[Open the evidence browser file](evidence.html) for 13 selected files, including [`summary.json`](results/atmosphere_55cnce_2026-09-23/summary.json). Each file has a download link and SHA-256 digest. Serve this checkout with `python -m http.server` to view the static browser.
+
+Rebuild the inventory and browser with `python scripts/evidence_catalog.py` and `python scripts/render_evidence_page.py`.
+
 ## Abstract
 
 The Open Exoplanet Evidence Lab tests whether exoplanet inferences remain
