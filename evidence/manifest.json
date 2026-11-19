@@ -1,0 +1,283 @@
+{
+  "schema": 1,
+  "project": "Open Exoplanet Evidence Lab",
+  "repository": "https://github.com/Biswajit1999/open-exoplanet-discovery-lab",
+  "files": [
+    {
+      "label": "Lab",
+      "path": "web/public/data/lab.json",
+      "role": "Data and provenance",
+      "bytes": 77433,
+      "sha256": "66a844f7b68e4d032c4e506687b16ce9b6f051b9327ae4e8098d919910c8e517",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "completeness",
+        "literature_gates",
+        "provenance",
+        "release",
+        "schema_version",
+        "snapshot_date",
+        "targets"
+      ],
+      "arrays": {
+        "literature_gates": 5,
+        "provenance": 6,
+        "targets": 40
+      }
+    },
+    {
+      "label": "Project",
+      "path": "web/public/data/project.json",
+      "role": "Data and provenance",
+      "bytes": 4724,
+      "sha256": "15d356c2ecb70bf9f5c62c776e43052b3a04210770dad20ce5bc050a16bac805",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "release",
+        "author",
+        "title",
+        "question",
+        "sources",
+        "validation"
+      ],
+      "arrays": {
+        "sources": 11,
+        "validation": 6
+      }
+    },
+    {
+      "label": "Results",
+      "path": "web/public/data/results.json",
+      "role": "Data and provenance",
+      "bytes": 2784,
+      "sha256": "f852df4d1a1e58ad92301bb89e30b34079b6604d98ec72f7e175cbc28fc72091",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "snapshot_date",
+        "nets3",
+        "hd190360",
+        "atmosphere",
+        "nets_completeness",
+        "tess",
+        "atmosphere_reproducibility"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Summary",
+      "path": "results/atmosphere_55cnce_2026-09-23/summary.json",
+      "role": "Tables and numerical results",
+      "bytes": 2003,
+      "sha256": "3e0cfa39ea0d1d7ce674fc9f3252ab3a24c1ea6b64d52a8abcbdb8d37c7bad45",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "alternate_reductions_per_visit",
+        "bibcode",
+        "broadband_results",
+        "common_band_micron",
+        "configuration_hash",
+        "generated_at_utc",
+        "independent_visits"
+      ],
+      "arrays": {
+        "common_band_micron": 2,
+        "limitations": 3
+      }
+    },
+    {
+      "label": "Pipeline temperature summary",
+      "path": "results/atmosphere_retrieval_validation_2026-10-12/pipeline_temperature_summary.csv",
+      "role": "Tables and numerical results",
+      "bytes": 388,
+      "sha256": "799de45e773156bb6ac00d950d31a91402653272f4f97b99ae2ab6e32dfa4b74",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 2,
+      "columns": 9,
+      "headers": [
+        "pipeline",
+        "visits",
+        "mean_brightness_temperature_k",
+        "mean_error_k",
+        "extra_inter_visit_scatter_k",
+        "reduced_chi2_after_extra_scatter",
+        "blackbody_bic_preferred_visits"
+      ],
+      "preview": [
+        [
+          "HANSOLO",
+          "5",
+          "1248.806644437747",
+          "133.93785221817404",
+          "286.0155903908294",
+          "1.0000000000000002",
+          "4"
+        ],
+        [
+          "stark",
+          "5",
+          "2129.2674440147716",
+          "236.53805470820558",
+          "526.4562824289715",
+          "0.9999999999999999",
+          "4"
+        ]
+      ]
+    },
+    {
+      "label": "Summary",
+      "path": "results/atmosphere_retrieval_validation_2026-10-12/summary.json",
+      "role": "Tables and numerical results",
+      "bytes": 1694,
+      "sha256": "7c762916874e9e623637619a439085ef18f02de2304f37fafd4164e08d44e8bd",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "archive_equilibrium_temperature_k",
+        "archive_radius_ratio",
+        "archive_stellar_temperature_k",
+        "claim_boundary",
+        "configuration_hash",
+        "generated_at_utc",
+        "independent_visits"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Census summary",
+      "path": "results/eso_nirps_harps_2026-09-23/census_summary.json",
+      "role": "Tables and numerical results",
+      "bytes": 397,
+      "sha256": "a57e6e01fc3db18d3fd637be19d2af092da888bec360567da74ed0d5d611c4b2",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "generated_at_utc",
+        "manifest_hash",
+        "nirps_products",
+        "nirps_products_count_query",
+        "nirps_targets_in_census",
+        "query_errors",
+        "targets_queried"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Nirps harps overlap summary",
+      "path": "results/eso_nirps_harps_2026-09-23/nirps_harps_overlap_summary.csv",
+      "role": "Tables and numerical results",
+      "bytes": 93904,
+      "sha256": "63ed3f466a31b093138004dc6d8520bc2db6be3135e4a2b97138e1c840fda04d",
+      "hash_basis": "LF-normalised text",
+      "format": "CSV",
+      "rows": 852,
+      "columns": 17,
+      "headers": [
+        "target_name",
+        "s_ra",
+        "s_dec",
+        "n_nirps_products",
+        "n_harps_products",
+        "n_nirps_epochs",
+        "n_harps_epochs"
+      ],
+      "preview": [
+        [
+          "108 Vir",
+          "221.37432",
+          "0.71997",
+          "15",
+          "11",
+          "15",
+          "11"
+        ],
+        [
+          "1191074832968581760",
+          "236.315738",
+          "13.50966",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        [
+          "1739379433242806144",
+          "321.939677",
+          "7.29507",
+          "1",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "1787984409900989824",
+          "318.0484115",
+          "17.5518",
+          "14",
+          "3",
+          "14",
+          "3"
+        ]
+      ]
+    },
+    {
+      "label": "Summary",
+      "path": "results/gaia_dr3_identity_2026-09-24/summary.json",
+      "role": "Tables and numerical results",
+      "bytes": 716,
+      "sha256": "0aa19f918444cf3289902c7c730f31f7c34762e53705fd53defdf7f78a54c2b7",
+      "hash_basis": "LF-normalised text",
+      "format": "JSON",
+      "keys": [
+        "gaia_dr3_rows",
+        "gaia_query_hash",
+        "generated_at_utc",
+        "identity_status_counts",
+        "interpretation",
+        "schema_version",
+        "simbad_query_hash"
+      ],
+      "arrays": {}
+    },
+    {
+      "label": "Atmosphere retrieval validation",
+      "path": "results/atmosphere_retrieval_validation_2026-10-12/figures/atmosphere_retrieval_validation.png",
+      "role": "Figures",
+      "bytes": 185248,
+      "sha256": "a84fdfdb68b8951f7133b9957d71d26d0d4e0359ffe141e088a9a44fbab7788f",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Published hz sensitivity context",
+      "path": "results/spores_hwo_robustness_2026-10-12/figures/published_hz_sensitivity_context.png",
+      "role": "Figures",
+      "bytes": 103383,
+      "sha256": "495f2cdf920dd22423a001561f767a236631f20e82e52950d75154b75c5e2a24",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Atmosphere reproducibility",
+      "path": "results/atmosphere_55cnce_2026-09-23/atmosphere_reproducibility.png",
+      "role": "Figures",
+      "bytes": 168716,
+      "sha256": "843c8c71a997a4cef291273d61ff17eee810f93ea0be2cea1369083d93a6b1af",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    },
+    {
+      "label": "Tess temporal context",
+      "path": "results/tess_hd10780_2026-09-23/tess_temporal_context.png",
+      "role": "Figures",
+      "bytes": 449915,
+      "sha256": "8120b4c4e16d41841fcae94b1e4d1a42e242f047134790ba95f53098afee1918",
+      "hash_basis": "exact bytes",
+      "format": "PNG"
+    }
+  ]
+}

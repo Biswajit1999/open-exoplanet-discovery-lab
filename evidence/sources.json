@@ -1,0 +1,71 @@
+{
+  "project": "Open Exoplanet Evidence Lab",
+  "repository": "https://github.com/Biswajit1999/open-exoplanet-discovery-lab",
+  "files": [
+    {
+      "label": "Lab",
+      "path": "web/public/data/lab.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Project",
+      "path": "web/public/data/project.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Results",
+      "path": "web/public/data/results.json",
+      "role": "Data and provenance"
+    },
+    {
+      "label": "Summary",
+      "path": "results/atmosphere_55cnce_2026-09-23/summary.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Pipeline temperature summary",
+      "path": "results/atmosphere_retrieval_validation_2026-10-12/pipeline_temperature_summary.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Summary",
+      "path": "results/atmosphere_retrieval_validation_2026-10-12/summary.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Census summary",
+      "path": "results/eso_nirps_harps_2026-09-23/census_summary.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Nirps harps overlap summary",
+      "path": "results/eso_nirps_harps_2026-09-23/nirps_harps_overlap_summary.csv",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Summary",
+      "path": "results/gaia_dr3_identity_2026-09-24/summary.json",
+      "role": "Tables and numerical results"
+    },
+    {
+      "label": "Atmosphere retrieval validation",
+      "path": "results/atmosphere_retrieval_validation_2026-10-12/figures/atmosphere_retrieval_validation.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Published hz sensitivity context",
+      "path": "results/spores_hwo_robustness_2026-10-12/figures/published_hz_sensitivity_context.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Atmosphere reproducibility",
+      "path": "results/atmosphere_55cnce_2026-09-23/atmosphere_reproducibility.png",
+      "role": "Figures"
+    },
+    {
+      "label": "Tess temporal context",
+      "path": "results/tess_hd10780_2026-09-23/tess_temporal_context.png",
+      "role": "Figures"
+    }
+  ]
+}
